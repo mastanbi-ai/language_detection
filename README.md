@@ -31,9 +31,8 @@ Built using **Streamlit**, **Scikit-learn**, and **Google Translate API**.
 
 ## 📂 Dataset Used
 
-* 📌 **Name of Dataset:** `YourDatasetName` (e.g., “Language Detection Dataset”)
+* 📌 **Name of Dataset:** “Language Detection Dataset”
 * 🌐 **Source:** [Mention source if public, else “Custom dataset”]
-* 🔢 **Number of samples:** `XXXX`
 * 🏷️ **Languages covered:** English, Hindi, French, Spanish, German, Telugu, etc.
 * 📑 **Features:** Text content, language label
 
@@ -107,7 +106,7 @@ Built using **Streamlit**, **Scikit-learn**, and **Google Translate API**.
 
 * **Streamlit Interface:**
 
-![App Screenshot](screenshots/app_screenshot.png)
+![App Screenshot](home.png)
 *🖥️ Enter text, select language, and get translation.*
 
 * **Power BI Dataset Visualization:**
